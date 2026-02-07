@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="studentno1"></p>
+    <p id="studentno2"></p>
+    <script>
+        class Student {
+            constructor(name,year) {
+                this.name = name;
+                this.year = year;
+            }
+
+            age() {
+                let date = new Date()
+                return date.getFullYear() - this.year;
+            }
+        }
+        ove = new Student("Ove" , 2000);
+        document.getElementById("studentno1").innerHTML = ove.name;
+        document.getElementById("studentno2").innerHTML = ove.age();
+</script>
+            
+</body>
+</html>
